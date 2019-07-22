@@ -1,0 +1,6 @@
+
+
+## Single operand commands
+
+| **Command** |   |   |   |   |
+|---|---|---|---|---|
